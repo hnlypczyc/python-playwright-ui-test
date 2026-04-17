@@ -1,0 +1,15 @@
+.pytest_cache\
+.ruff_cache\
+.venv\
+__pycache__\
+*.pyc
+reports\allure-results\*
+reports\screenshots\*
+reports\traces\*
+reports\videos\*
+logs\*
+!reports\allure-results\.gitkeep
+!reports\screenshots\.gitkeep
+!reports\traces\.gitkeep
+!reports\videos\.gitkeep
+!logs\.gitkeep

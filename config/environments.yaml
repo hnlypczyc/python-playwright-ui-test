@@ -1,0 +1,18 @@
+default:
+  timeout: 10000
+  navigation_timeout: 20000
+  headless: true
+  slow_mo: 0
+  browser: chromium
+  retries: 1
+  workers: 2
+  record_video: true
+  record_trace: true
+  screenshot: only-on-failure
+  keep_passed_artifacts: true
+
+demo:
+  base_url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+  credentials:
+    username: Admin
+    password: admin123

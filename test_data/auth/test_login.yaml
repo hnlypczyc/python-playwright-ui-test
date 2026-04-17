@@ -1,0 +1,9 @@
+test_valid_login:
+  username: Admin
+  password: admin123
+  expected_heading: Dashboard
+
+test_invalid_login:
+  username: InvalidUser
+  password: invalidPassword
+  expected_error: Invalid credentials

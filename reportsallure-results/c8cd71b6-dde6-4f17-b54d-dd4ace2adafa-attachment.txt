@@ -1,0 +1,2 @@
+2026-04-07 17:26:27 | INFO | conftest | Loaded runtime config | env=demo browser=chromium headless=True
+2026-04-07 17:26:28 | INFO | utils.data_loader | No data found for case test_login_page_displayed in D:\code\automation\python-playwright-ui-test\test_data\auth\test_login.yaml

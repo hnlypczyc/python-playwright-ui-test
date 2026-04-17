@@ -1,0 +1,4 @@
+test_dashboard_load_after_login:
+  username: Admin
+  password: admin123
+  expected_url_contains: /dashboard
